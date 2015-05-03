@@ -1,5 +1,8 @@
 Welcome to the ProfilePal wiki!
 
+## Now available from the PowerShellGallery!
+https://www.powershellgallery.com/packages/ProfilePal/
+
 ## How to install
 You may either download the latest release (zip), download the latest repository (as a zip) or otherwise Clone with your GitHub client.
 
